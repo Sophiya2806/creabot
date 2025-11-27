@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/creabot/static/css/main.11be1545.css",
+    "main.js": "/creabot/static/js/main.3912cf31.js",
+    "index.html": "/creabot/index.html",
+    "main.11be1545.css.map": "/creabot/static/css/main.11be1545.css.map",
+    "main.3912cf31.js.map": "/creabot/static/js/main.3912cf31.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.11be1545.css",
+    "static/js/main.3912cf31.js"
+  ]
+}
